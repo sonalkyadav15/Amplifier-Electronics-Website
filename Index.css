@@ -1,0 +1,266 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: serif;
+}
+#bgimg{
+    background-image: url(./ProjectPic/backgroundimg.jpg);
+    /* background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO5erSUfaih_72ZR6VNkOvGtQAyZQ7jbRuGA&usqp=CAU); */
+
+    /* background-image:url(https://ciit.edu.ph/wp-content/uploads/2019/12/imageedit_7_8147831748.jpg); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0%;
+ }
+header{ 
+    display: flex;
+    justify-content: space-between;
+    height: 75px;
+    width: 100%;
+    /* position:fixed;
+  top: 0%;
+background-color:transparent
+z-index: 2; */
+
+}
+#logo img{
+    width:80px;
+    height: 70px;
+    margin-top: 2px;
+    margin-left: 10px;
+}
+
+header a{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    padding-bottom: 0;
+    margin: 10px;
+    font-size: 20px;
+    padding: 5px;
+}
+header a:hover{
+   color:rgb(0, 0, 0);
+   /* border-bottom: 2px solid orange; */
+   padding: 5px;
+   background-color: #ffffff;
+   
+}
+header #headerlink{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+    align-items: center;
+    height:90vh;
+    color: rgb(255, 255, 255);
+}
+section #sectioninfo h1 {
+    font-weight: bold;
+    font-size: 60px;
+    text-transform: uppercase;
+    margin: 0;
+    text-align: center;
+}
+section #sectioninfo p {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 30px;
+    margin: 2%;
+    text-align: center;
+}
+section button{
+    border:2px solid rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+    background-color:transparent;
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 10px;
+    /* margin-bottom: 50px; */
+    text-align: center;
+    text-decoration: none;
+}
+section button:hover{
+    color:rgb(0, 0, 0);
+    border:2px solid rgb(0, 0, 0);
+}
+
+section a:hover{
+    text-decoration: none;
+}
+
+
+/* button .btn .btn-outline-dark{
+    border:2px solid black;
+} */
+
+
+aside{
+    display: flex;
+    padding: 10px;
+    background-color:white;
+    /* border: 2px solid rgba(192, 53, 53, 0.8); */
+    /* box-shadow: 0 0 7px 5px rgba(0,0,0,0.3); */
+}
+.asideimg{
+width: 100%;
+height: 100%;
+overflow: hidden;
+position: relative;
+background-image: url(./img1.jpg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+animation:change 30s infinite ease-in-out
+}
+@keyframes change{
+0%{
+    background-image: url(./ProjectPic/Image1.jpg);
+}
+20%{
+    background-image: url(./ProjectPic/Image2.jpg);
+}
+40%{
+    background-image: url(./ProjectPic/Image3.jpg);
+}
+60%{
+    background-image: url(./ProjectPic/Image4.jpg);
+}
+80%{
+    background-image: url(./ProjectPic/Image5.jpg);
+}
+100%{
+    background-image: url(./ProjectPic/Image6.jpg);
+}
+}
+aside .asideimg{
+  width: 50%;
+  height: 80vh;
+  margin: 4px 5px;
+}
+.asideimg img{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+}
+#asideinfo{
+     width: 50%;
+     height: 80vh;
+     display: flex;
+     flex-direction: column;
+     align-items:center;
+}
+.AIF{
+    margin:8px;
+}
+.AIF h1{
+    font-size:30px;
+}
+.AIS {
+    margin: 10px;
+}
+.AIS p{
+padding: 2px;
+font-size: 20px;
+font-style: italic;
+margin-top:10px;
+}
+#para{
+    margin-left: 20px;
+}
+
+
+article{
+    margin-top: 10px;
+    background-color:white;
+    /* border: 2px solid rgb(171, 171, 171,0.8); */
+}
+.articleinfo{
+    text-align: center;
+    margin: 30px 20px;
+    font-size: 24px;
+}
+.content h2{
+text-align: center;
+margin: 0;
+padding-top: 10px;
+}
+.gallery{
+display: flex;
+flex-wrap: wrap;
+width: 100%;
+justify-content: center;
+align-items: center;
+margin: 50px 0;
+}
+.gallery .content{
+width: 20%;
+margin: 15px;
+box-sizing: border-box;
+float: left;
+text-align: center;
+border-radius: 20px;
+box-shadow: 0 14px 28px rgba(0,0,0,0.25),0 10px 10px rgba(0,0,0,0.22);
+background: white;
+}
+
+.content img{
+width: 100%;
+height: 200px;
+text-align: center;
+margin:  0 auto;
+display: block;
+border-radius: 20px;
+}
+.content p{
+text-align: center;
+color: rgb(178, 190, 195);
+padding-top:0 8px;
+}
+.content h6{
+font-size: 16px;
+text-align: center;
+color: rgb(34, 47, 62);
+margin: 0;
+padding-bottom: 10px;
+}
+
+footer {
+    background: #090909;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    width: 100%;
+    /* align-items: center; */
+    /* flex-wrap: nowrap; */
+}
+.social-links a {
+    font-size: 18px;
+    display: inline-block;
+    background: rgb(92, 184, 116);
+    color: rgb(255, 255, 255);
+    line-height: 0;
+    padding: 8px 0;
+    margin-right: 4px;
+    border-radius: 50%;
+    text-align: center;
+    width: 30px;
+    height: 20px;
+    transition: 0.3s;
+}
+footer a:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+.address p{
+    font-size: 17px;
+    font-style: italic;
+}

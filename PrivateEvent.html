@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Private Event</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css" rel="style.css">
+     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" rel="stylesheet">
+    <style>
+    body{
+      margin: 0;
+      font-family: serif;
+      background-color: white;
+    }
+
+    header{
+      display: flex;
+      justify-content: space-between;
+      height: 80px;
+      width: 100%;
+      box-shadow: 0 0 7px rgba(0,0,0,0.3);
+      position:sticky;
+      top: 0%;
+      z-index: 2;
+      background-color:white;
+    }
+    #logo img{
+      width:80px;
+      height: 70px;
+      margin-top: 6%;
+      margin-left: 10px;
+    }
+    header a{
+      text-decoration: none;
+      font-weight: bold;
+      color: rgb(0, 0, 0);
+      padding-bottom: 0;
+      margin: 10px;
+      font-size: 20px;
+    }
+    header a:hover{
+      color:rgb(0, 0, 255);
+      border-bottom: 2px solid rgb(0, 0, 255);
+      padding-bottom: 5px;
+    }
+    header #headerlink{
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+   }
+    .content h1{
+      text-align: center;
+      font-size: 30px;
+      margin: 0;
+      padding-top: 10px;
+    }
+    .gallery{
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+      justify-content: center;
+      align-items: center;
+      margin: 50px 0;
+    }
+          .content{
+            width: 20%;
+            margin: 15px;
+            box-sizing: border-box;
+            float: left;
+            text-align: center;
+            border-radius: 20px;
+            cursor: pointer;
+            padding-top: 10px;
+            /* box-shadow: 0 14px 28px rgba(0,0,0,0.25),0 10px 10px rgba(0,0,0,0.22); */
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1),0 3px 6px rgba(0,0,0,0.23);
+            transition: .4s;
+            background: white;
+          }
+          .content img{
+            width: 200px;
+            height: 200px;
+            text-align: center;
+            margin:  0 auto;
+            display: block;
+          }
+          .content p{
+            text-align: center;
+            color: rgb(178, 190, 195);
+            padding-top:0 8px;
+          }
+          .content h6{
+            font-size: 15px;
+            text-align: center;
+            color: rgb(34, 47, 62);
+            margin: 0;
+          }
+          button{
+            text-align: center;
+            font-size: 24px;
+            color: white;
+            width: 100%;
+            padding: 15px;
+            border:0;
+            outline: none;
+            cursor: pointer;
+            margin-top: 5px;
+            border-bottom-right-radius:20px;
+            border-bottom-left-radius: 20px;
+          }
+          button:hover{
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1),0 3px 6px rgba(0,0,0,0.23);
+          }
+          .join-1{
+            background-color: orangered;
+          }
+          .join-2{
+            background-color:orange;
+          }
+          .join-3{
+            background-color:darkblue;
+          }
+          .join-4{
+            background-color: orangered;
+          }
+          .join-5{
+            background-color:rgb(120, 124, 181);
+          }
+          .join-6{
+            background-color:rgb(0, 0, 255,0.8);
+          }
+          
+
+          footer {
+                background: #090909;
+                color: #fff;
+                font-size: 20px;
+                text-align: center;
+                padding: 30px 0;
+                display: flex;
+                justify-content: space-around;
+                margin-top: 20px;
+                width: 100%;
+                /* align-items: center; */
+                /* flex-wrap: nowrap; */
+            }
+            .social-links a {
+                font-size: 18px;
+                display: inline-block;
+                background: rgb(92, 184, 116);
+                color: rgb(255, 255, 255);
+                line-height: 0;
+                padding: 8px 0;
+                margin-right: 4px;
+                border-radius: 50%;
+                text-align: center;
+                width: 30px;
+                height: 20px;
+                transition: 0.3s;
+            }
+            footer a:hover{
+                background-color: white;
+                color: black;
+            }
+            .address p{
+                font-size: 17px;
+                font-style: italic;
+            }
+        </style>
+    </head>
+    <body>
+      <header>
+        <div id="logo"><img src="./ProjectPic/AE_LOGO.png"></div>
+    
+        <div id="headerlink">
+            <div class="link"><a href="Index.html">Home</a></div>
+            <div class="link"><a href="PublicEvent.html">Public Event</a></div>
+            <div class="link"><a href="Login.html">Private Event</a></div>
+            <div class="link"><a href="Login.html">Login</a></div>
+            <div class="link"><a href="Ragistration.html">Ragistration</a></div>
+        </div>
+    </header>
+    <section>
+      <div class="gallery">
+
+        <div class="content">
+          <img src="./ProjectPic/html.png" alt="">
+          <h1>Html</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <h6>Taken:-Yogesh sir</h6>
+          <h6>Duration:-6week</h6>
+          <button class="join-1">Join Now</button>
+        </div>
+    
+        <div class="content">
+          <img src="./ProjectPic/python.png" alt="">
+          <h1>Python</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <h6>Taken:-Sagar Sir</h6>
+          <h6>Duration:-8week</h6>
+          <button class="join-2">Join Now</button>
+        </div>
+    
+      <div class="content">
+        <img src="./ProjectPic/CLang.png" alt="">
+        <h1>C Language</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <h6>Taken:-Sagar Sir</h6>
+        <h6>Duration:-8week</h6>
+        <button class="join-3">Join Now</button>
+      </div>
+    </div>
+    <!-- 2nd row -->
+    <div class="gallery">
+
+      <div class="content">
+        <img src="./ProjectPic/mySQL.png" alt="">
+        <h1>mySQL</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <h6>Taken:-Yogesh sir</h6>
+        <h6>Duration:-6week</h6>
+        <button class="join-4">Join Now</button>
+      </div>
+  
+      <div class="content">
+        <img src="./ProjectPic/php.png" alt="">
+        <h1>Python</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <h6>Taken:-Sagar Sir</h6>
+        <h6>Duration:-8week</h6>
+        <button class="join-5">Join Now</button>
+      </div>
+  
+    <div class="content">
+      <img src="./ProjectPic/CPP.png" alt="">
+      <h1>CPP Language</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+      <h6>Taken:-Sagar Sir</h6>
+      <h6>Duration:-8week</h6>
+      <button class="join-6">Join Now</button>
+    </div>
+  </div>
+  </section>
+  <footer>
+    <div class="links">
+        <h2>Contact Us</h2>
+        <div class="social-links">
+          
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="mileto:sonalyadav152004@gmail.com"><i class="fa-brands fa-at"></i></a>
+            <a href="tel:+8624832933"><i class="fa-solid fa-mobile-screen"></i></a>
+
+        </div>
+    </div>
+    <div class="address">
+        <h2>Come Say Hello!</h2>
+        <p>Krushna kannale,saidapur<br>Karad,Maharashtra 415124</p>
+    </div>
+  </footer>    
+    </body>
+</html>

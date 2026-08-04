@@ -1,0 +1,210 @@
+  
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content:center;
+            align-items: center;
+            border: 2px solid rgb(99, 99, 99,0.2) ;
+            font-family: serif;
+         }
+        header{
+            display: flex;
+            justify-content: space-between;
+            height: 80px;
+            width: 100%;
+            /* margin: 5px 5px; */
+            box-shadow: 0 0 7px rgba(0,0,0,0.3);
+            /* background-color: rgb(0, 0, 255,0.8); */
+            position:sticky;
+            top: 0%;
+            background-color: white;
+            z-index: 2;
+          
+        }
+        #logo img{
+                width:80px;
+                height: 70px;
+                margin-top: 6%;
+                margin-left: 10px;
+            }
+        header a{
+            text-decoration: none;
+            font-weight: bold;
+            color: rgb(0, 0, 0);
+            padding-bottom: 0;
+            margin: 10px;
+            font-size: 20px;
+        }
+        header a:hover{
+            color:rgb(0, 0, 255);
+            border-bottom: 2px solid rgb(0, 0, 255);
+           padding-bottom: 5px;
+        }
+        header #headerlink{
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+
+       nav *{
+            margin: 0;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        nav{
+            font-size: 14px;
+        }
+        .container{
+            background-color: white;
+            width: 500px;
+            padding: 25px;
+            margin: 50px auto 0;
+            border-top: 3px solid blue;
+            border-bottom: 3px solid blue;
+            box-shadow: 0 0 7px 5px rgba(0,0,0,0.5);
+        }
+        .container h2{
+            font-size: 24px;
+            line-height: 25px;
+            padding: 30px;
+            text-align: center;
+        }
+        .input-name{
+            width: 90%;
+            position: relative;
+            margin: 20px auto;
+        }
+        .name{
+            padding: 8px 0px 8px 40px;
+            width: 45%;
+        }
+        .input-name span{
+            padding-left:35px;
+        }
+        .text-name{
+            width: 100%;
+            padding: 8px 0 8px 40px;
+        }
+        .input-name i{
+            position: absolute;
+            font-size: 18px;
+            color: blue;
+            border-right: 1px solid rgb(204, 204, 204);
+        }
+        .icon{
+            padding:7px 11px;
+        }
+        .email{
+            padding: 7px;
+        }
+        .text-name, .name{
+            border: 1px solid rgb(215, 215, 215);
+            outline:none;
+        }
+        .text-name:hover,.name:hover{
+            background-color: rgb(212, 212, 212);
+        }
+        .text-name:focus, .name:focus{
+            border-color: blue;
+        }
+        .radio-button{
+            margin-right: 2px;
+        }
+        .input-name label{
+            margin-right: 30px;
+            font-size: 16px;
+        }
+
+        
+        .State , .language{
+            display: inline-block;
+            width: 100%;
+            height: 35px;
+            padding:0px 10px;
+            cursor: pointer;
+            border: 1px solid rgb(204, 204, 204);
+            color: rgb(123, 123, 123);
+            border-radius: 0;
+            background: white;
+            appearance:none;
+        }
+        .State:hover,.language:hover{
+            background-color: #fafafa;
+            color: blue;
+            border-color:blue;
+            outline: none;
+        }
+        .arrow{
+            position: absolute;
+            top:calc(50% - 4px);
+            right:15px;
+            width: 0;
+            height: 0;
+            pointer-events: none;
+            border-width: 10px 5px 0 5px;
+            border-style: solid;
+            border-color:rgb(123, 123, 123) transparent transparent transparent;
+
+        }
+        .State:hover + .arrow, .language:hover+.arrow{
+            border-top-color: blue;
+        }
+
+         .check{
+            margin-left:6px;
+        }
+
+        .button{
+            background-color: blue;
+            color: white;
+            height: 35px;
+            line-height: 35px;
+            width: 100%;
+            border: none;
+            font-size: 20px;
+            outline: none;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        .button:hover{
+            background-color:rgb(0, 0, 255,0.8);
+        }
+
+        
+        footer {
+                background: #090909;
+                color: #fff;
+                font-size: 20px;
+                text-align: center;
+                padding: 30px 0;
+                display: flex;
+                justify-content: space-around;
+                margin-top: 20px;
+                width: 100%;
+                /* align-items: center; */
+                /* flex-wrap: nowrap; */
+            }
+            .social-links a {
+                font-size: 18px;
+                display: inline-block;
+                background: rgb(92, 184, 116);
+                color: rgb(255, 255, 255);
+                line-height: 0;
+                padding: 8px 0;
+                margin-right: 4px;
+                border-radius: 50%;
+                text-align: center;
+                width: 30px;
+                height: 20px;
+                transition: 0.3s;
+            }
+            footer a:hover{
+                background-color: white;
+                color: black;
+            }
+            .address p{
+                font-size: 17px;
+                font-style: italic;
+            }

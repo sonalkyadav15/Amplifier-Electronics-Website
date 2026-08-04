@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" rel="stylesheet">
+    <link href="Ragistration.css" rel="stylesheet">
+
+    <script language="javascript" type="text/javascript">
+        function DisplayPrice(element) {
+            var x = element.options[element.selectedIndex].value;
+      
+            if(x =="Clang")
+            {
+                x = "2500";
+            }
+            else if(x =="CPP")
+            {
+                x = "2560";
+            }
+            else if(x =="Java")
+            {
+                x = "2000";
+            }
+            else if(x =="Advance Java")
+            {
+                x = "2600";
+            }
+            else if(x =="Web Development")
+            {
+                x = "2700";
+            }
+            else if(x =="Python")
+            {
+                x = "2800";
+            }
+            else
+            {
+                x = "0";
+            }
+            var a = document.getElementById("id1").value = x;
+            document.getElementById("id1").readOnly = true;
+        }
+    </script>
+
+</head>
+
+<body>
+    <header>
+        <div id="logo"><img src="./ProjectPic/AE_LOGO.png"></div>
+        <div id="headerlink">
+            <div class="link"><a href="Index.html">Home</a></div>
+            <div class="link"><a href="PublicEvent.html">Public Event</a></div>
+            <div class="link"><a href="Login.html">Private Event</a></div>
+            <div class="link"><a href="Login.html">Login</a></div>
+            <div class="link"><a href="Ragistration.html">Ragistration</a></div>
+        </div>
+    </header>
+    <nav>
+        <div class="container">
+            <h2>Ragistration Form</h2>
+            <div class="form-container">
+                <form action="Ragistration.php" method="POST">
+                    <div class="input-name">
+                        <i class="fa fa-user icon"></i>
+                        <input type="text" placeholder="First Name" class="name" name="firstname">
+
+                        <span>
+                            <i class="fa fa-user icon"></i>
+                            <input type="text" placeholder="Last Name" class="name" name="lastname">
+                        </span>
+                    </div>
+
+                    <div class="input-name">
+                        <i class="fa fa-envelope email"></i>
+                        <input type="email" placeholder="Email" class="text-name" name="email">
+                    </div>
+                    <div class="input-name">
+                        <i class="fa fa-lock icon"></i>
+                        <input type="password" placeholder="password" class="text-name" name="password01">
+                    </div>
+                    <div class="input-name">
+                        <i class="fa fa-lock icon"></i>
+                        <input type="password" placeholder="Confiem Password" class="text-name" name="password02">
+                    </div>
+
+                    <div class="input-name">
+                        <label>Gender</label>
+                        <input type="radio" class="radio-button" name="gender" value="m">
+                        <label>Male</label>
+
+                        <input type="radio" class="radio-button" name="gender" value="f">
+                        <label>Female</label>
+
+                        <input type="radio" class="radio-button" name="gender" value="o">
+                        <label>Other</label>
+                    </div>
+
+
+
+
+                    <div class="input-name">
+                        <select class="State" name="state">
+                            <option value="">Select Your State</option>
+                            <option value="Maharatra">Maharatra</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Panjab">Panjab</option>
+                            <option value="Keral">Keral</option>
+                        </select>
+
+                        <div class="arrow"></div>
+                    </div>
+
+                    <div class="input-name">
+                        <select class="language" onchange="DisplayPrice(this)"  name="lang">
+                            <option value="">Select Your language</option>
+                            <option value="Clang">Clang</option>
+                            <option value="CPP">CPP</option>
+                            <option value="Java">Java</option>
+                            <option value="Advance Java">Advance Java</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Python">Python</option>
+                        </select>
+                        <div class="arrow"></div>
+                    </div>
+
+                    <div class="input-name">
+                        <input type="text" size="20" name="tf1" id="id1" value="Price"
+                            style="padding: 10px;"><label>Rs</label><br><br>
+                        <input type="checkbox" class="check-button" id="cb">
+                        <label class="check" for="cb">I accept the all terms and conditions</label>
+                    </div>
+
+                    <div class="input-name">
+                        <input type="submit" class="button" value="Ragistration">
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </nav>
+    <footer>
+        <div class="links">
+            <h2>Contact Us</h2>
+            <div class="social-links">
+
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="mileto:sonalyadav152004@gmail.com"><i class="fa-brands fa-at"></i></a>
+                <a href="tel:+8624832933"><i class="fa-solid fa-mobile-screen"></i></a>
+            </div>
+        </div>
+        <div class="address">
+            <h2>Come Say Hello!</h2>
+            <p>Krushna kannale,saidapur<br>Karad,Maharashtra 415124</p>
+        </div>
+    </footer>
+</body>
+
+</html>

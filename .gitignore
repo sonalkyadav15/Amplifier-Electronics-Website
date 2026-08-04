@@ -1,0 +1,4 @@
+ProjectPic/*
+!ProjectPic/.gitkeep
+
+config/database.php

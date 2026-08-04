@@ -1,0 +1,144 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    padding: 3px;
+    padding-top: 0%;
+    font-family: serif;
+   }
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    width: 100%;
+    /* margin: 5px 5px; */
+    box-shadow: 0 0 7px rgba(0,0,0,0.3);
+    position:sticky;
+    top: 0%;
+    z-index: 2;
+    background-color:white;
+}
+#logo img{
+    width:80px;
+    height: 70px;
+    margin-top: 6%;
+    margin-left: 10px;
+}
+header a{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    padding-bottom: 0;
+    margin: 10px;
+    font-size: 20px;
+}
+header a:hover{
+   color:rgb(0, 0, 255);
+   border-bottom: 2px solid rgb(0, 0, 255);
+
+   padding-bottom: 5px;
+}
+header #headerlink{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.section{
+    margin: 25px;
+    padding: 5px;
+    font-family:-webkit-body;
+    box-shadow: 0 0 7px 5px rgba(0,0,0,0.3);
+    border-top: 2px solid blue;
+    border-bottom: 2px solid blue;
+    width: 400px;
+
+}
+
+.section h3{
+    font-size: 24px;
+    line-height: 25px;
+    padding: 30px;
+    text-align: center;
+}
+.password{
+    text-align: right;
+    margin-right: 4px;
+}
+/* button.btn.btn-outline-primary {
+    padding: 5px 50px;
+    margin: 20px;
+    font-size: 20px;
+    color:blue;
+
+} */
+.button{
+    background-color: blue;
+    color: white;
+    height: 35px;
+    line-height: 35px;
+    width: 90%;
+    border: none;
+    font-size: 20px;
+    outline: none;
+    cursor: pointer;
+    margin-bottom: 10px;
+    padding: 0%;
+}
+.button:hover{
+    background-color:rgb(0, 0, 255,0.8);
+}
+/* button.btn.btn-outline-primary a :hover{
+    color: white;
+    text-decoration: none;
+} */
+#formfooter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px auto;
+}
+#formfooter #formfooterinfo a{
+    color: blue;
+}
+#formfooter .button a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 4px 42%;
+}
+
+
+footer {
+    background: #090909;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    width: 100%;
+}
+.social-links a {
+    font-size: 18px;
+    display: inline-block;
+    background: rgb(92, 184, 116);
+    color: rgb(255, 255, 255);
+    line-height: 0;
+    padding: 8px 0;
+    margin-right: 4px;
+    border-radius: 50%;
+    text-align: center;
+    width: 30px;
+    height: 35px;
+    transition: 0.3s;
+}
+footer a:hover{
+    background-color: white;
+    color: black;
+}
+.address p{
+    font-size: 17px;
+    font-style: italic;
+}
